@@ -6,7 +6,9 @@ I'm open to remote internships and freelance projects. The best way to reach me 
 
 ## Client work
 
-### [Triangle Events](https://triangle.sa)
+### [Triangle Events](https://github.com/NightRaven20x/triangle-events-case-study)
+
+[![Triangle Events website in English on desktop and Arabic on a phone](images/triangle-01-cover.jpg)](https://github.com/NightRaven20x/triangle-events-case-study)
 
 The Arabic and English website and admin portal for a Saudi events company, live at [triangle.sa](https://triangle.sa). I designed it in Figma and built it through to launch. Staff can draft, preview and publish changes, and the portal stops two people from overwriting each other's work.
 
@@ -20,7 +22,7 @@ A trip booking site in Arabic, English and French for a hiking agency in Algiers
 
 `Next.js` `TypeScript` `Payload CMS` `PostgreSQL` `Playwright`
 
-The code for both live sites is private because it belongs to client projects.
+The code for both live sites is private because it belongs to client projects. The links above explain what I built and why.
 
 ## Student club
 
