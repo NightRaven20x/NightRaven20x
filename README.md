@@ -2,7 +2,7 @@
 
 I'm a full-stack developer and UI/UX designer in Algiers. I design and build websites in Arabic and English, with admin panels that let a team update its own content without calling a developer.
 
-I'm open to remote internships and freelance projects. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/essam-alarbashli-902b47243).
+I'm open to remote internships and freelance projects. See my work on [my portfolio](https://nightraven20x.github.io/essam-portfolio/), or reach me on [LinkedIn](https://www.linkedin.com/in/essam-alarbashli-902b47243).
 
 ## Client work
 
