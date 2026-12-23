@@ -24,6 +24,10 @@ A trip booking site in Arabic, English and French for a hiking agency in Algiers
 
 The code for both live sites is private because it belongs to client projects. The links above explain what I built and why.
 
+## Brand design
+
+**ADALYN Wellness Clinic:** a brand guideline and business card for a clinic in Algiers, in English, French and Arabic. You can see both on [my portfolio](https://nightraven20x.github.io/essam-portfolio/).
+
 ## Student club
 
 I'm Vice President of the NIT Computer Society at Numidia Institute of Technology, and I was its Development Lead before that.
